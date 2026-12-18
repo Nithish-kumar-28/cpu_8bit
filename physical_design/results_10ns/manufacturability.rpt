@@ -1,0 +1,19 @@
+Design Name: cpu
+Run Directory: /openlane/designs/cpu_8bit_10ns/runs/RUN_2026.12.18_10.16.05
+----------------------------------------
+
+Magic DRC Summary:
+Source: /openlane/designs/cpu_8bit_10ns/runs/RUN_2026.12.18_10.16.05/reports/signoff/drc.rpt
+Total Magic DRC violations is 0
+----------------------------------------
+
+LVS Summary:
+Source: /openlane/designs/cpu_8bit_10ns/runs/RUN_2026.12.18_10.16.05/logs/signoff/38-cpu.lef.lvs.log
+Number of nets: 134                        |Number of nets: 134                        
+Design is LVS clean.
+----------------------------------------
+
+Antenna Summary:
+Source: /openlane/designs/cpu_8bit_10ns/runs/RUN_2026.12.18_10.16.05/logs/signoff/40-arc.log
+Pin violations: 0
+Net violations: 0
